@@ -15,6 +15,9 @@ author_profile: true
 
 |Year| Level | Topic | Place |
 |------|-------|-------|-------|
+|2026|BSc|Slurry Learning and Understanding for Reliable Pumping|Aalborg University|
+|2026|BSc|Scalable and Efficient LEGO Element Identity Verification Using Multi-View Computer Vision|Aalborg University|
+|2026|BSc|Leading Edge Erosion Classification|Aalborg University|
 |2026|MSc|A Study of Reliability-Aware Super-Resolution in Robotic Laparoscopic Imaging|Aalborg University|
 |2026|MSc|Spatio-temporal Object Detection in Thermal Surveillance|Aalborg University|
 |2026|MSc|Object Detection For Thermal Images Across Time and Season|Aalborg University|
