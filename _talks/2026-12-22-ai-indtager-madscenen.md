@@ -11,3 +11,4 @@ header:
 ---
 Featured in Politiken discussing the use of artificial intelligence to generate food images, and its implications for perception the potential consequences.
 [Read the article in Politiken](https://politiken.dk/ibyen/art11080239/%C2%BBS%C3%A5dan-der-ser-en-fl%C3%A6skesteg-jo-ikke-ud%C2%AB-Ai-indtager-madscenen-i-K%C3%B8benhavn)
+<img src="/images/pizza.jpeg" alt="AI generated pizzap" class="align-center" width="500">
