@@ -4,7 +4,7 @@ collection: talks
 type: "Media coverage"
 permalink: /talks/2026-ai-madscenen
 venue: "Politiken"
-date: 2026-22-12
+date: 2026-12-22
 location: "Online"
 header:
   teaser: /images/pizza.jpeg
